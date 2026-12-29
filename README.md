@@ -1,4 +1,5 @@
-# CertSCD: Semi-Supervised Semantic Change Detection via Error-Bounded Pseudo-Labeling
+# CertSCD
+## Semi-Supervised Semantic Change Detection via Error-Bounded Pseudo-Labeling
 
 Official PyTorch implementation of **certified semi-supervised SCD (CertSCD)**.
 
