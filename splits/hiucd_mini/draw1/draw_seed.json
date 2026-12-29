@@ -1,0 +1,20 @@
+{
+  "seed": 10001,
+  "redraws": 0,
+  "rule": "every land-cover class at t1 and t2 among the labeled changed pixels of the smallest subset",
+  "cover_min_pairs": 20,
+  "required": [
+    "t1:grass",
+    "t1:building",
+    "t1:road",
+    "t1:others",
+    "t1:bare land",
+    "t1:woodland",
+    "t2:grass",
+    "t2:building",
+    "t2:road",
+    "t2:others",
+    "t2:bare land"
+  ],
+  "rejected": []
+}

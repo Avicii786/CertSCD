@@ -1,0 +1,8 @@
+# THE METHOD: B1 (UniMatch-SCD) + the VLM teacher's certified changes merged into the network
+# teacher's pseudo-labels (certscd/pseudo/merge.py). Which model it is depends on the maps:
+#   maps from scripts/certify_pairs.py --mode conformal  -> ours (calibrated certification)
+#   maps from scripts/certify_pairs.py --mode pcc        -> row 3 control (raw VLM labels)
+# Stack after semi_softmax.yaml and framework_configs/unimatch.yaml, and pass
+#   --data.vlm_maps <directory written by certify_pairs.py for the SAME fraction and draw>
+model:
+  vlm_merge: true

@@ -1,0 +1,4 @@
+# Ablation of the method: no class information from the VLM. Its certified changes are used, but the
+# classes of changed pixels come from the teacher only. Stack after main_configs/semi_vlm.yaml.
+model:
+  vlm_class_targets: none

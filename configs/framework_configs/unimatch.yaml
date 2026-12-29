@@ -1,0 +1,17 @@
+# Shared semi-supervised FRAMEWORK, UniMatch-style (Yang et al., "Revisiting Weak-to-Strong
+# Consistency in Semi-Supervised Semantic Segmentation", CVPR 2023), for EVERY semi method:
+#   weak view  -> EMA teacher -> the method's pseudo-label rule (unchanged)
+#   student is trained on the same pseudo-labels from
+#     * 2 independent strong views (own photometric draw, D4 transform, CutMix box), and
+#     * 1 feature-perturbed view: the weak images with channel dropout 0.5 on every
+#       encoder level, ONE mask per pair shared by both dates (no fake t1-t2 difference;
+#       UniMatch's CD code drops channels of |f1 - f2| for the same reason), BatchNorm
+#       running statistics frozen during that pass; decoded by the same heads.
+#   L_u = 0.5 * mean(L_strong1, L_strong2) + 0.5 * L_fp        (UniMatch's 0.25/0.25/0.5)
+# Stack after the method config:  ... --config configs/main_configs/<method>.yaml
+#                                     --config configs/framework_configs/unimatch.yaml
+# The network, heads, losses and pseudo-label rules are unchanged. Cost: about 2x per step.
+model:
+  n_strong: 2
+  fp_weight: 0.5
+  fp_dropout: 0.5

@@ -1,0 +1,11 @@
+# Labeled-only lower bound (softmax heads + cross-entropy).
+# Same network, optimiser and schedule as every semi-supervised run.
+model:
+  semi: false
+  backbone_weights: pretrained/resnet34.safetensors
+trainer:
+  logger:
+    class_path: pytorch_lightning.loggers.TensorBoardLogger
+    init_args:
+      save_dir: experiments/supervised_experiments
+      name: auto

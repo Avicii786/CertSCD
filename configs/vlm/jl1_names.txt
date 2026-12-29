@@ -1,0 +1,5 @@
+cropland,farmland,crop field,cultivated land,agricultural land
+road,street,highway,dirt road,pavement
+forest,woodland,tree,grassland,grass,shrub
+building,roof,house
+bare ground,bareland,barren land,soil,construction site

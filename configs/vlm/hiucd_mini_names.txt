@@ -1,0 +1,9 @@
+water,river,lake,pond,sea
+grass,lawn,grassland,meadow,low vegetation
+building,roof,house
+greenhouse,glasshouse
+road,street,highway,pavement
+bridge,overpass,viaduct
+construction site,building under construction,construction materials,temporary structure
+bare land,bare soil,barren land,sand,gravel
+woodland,forest,tree

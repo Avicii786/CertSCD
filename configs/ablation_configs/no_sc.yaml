@@ -1,0 +1,4 @@
+# Ablation: remove Bi-SRNet's semantic consistency (SC) loss, which is part of the default
+# recipe (configs/base/trainer.yaml).
+model:
+  lambda_sc: 0.0

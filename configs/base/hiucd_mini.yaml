@@ -1,0 +1,21 @@
+# Hi-UCD mini (0.1 m, Tallinn, 9 classes), cut into 512 x 512 patches by scripts/prepare_hiucd_mini.py:
+# train 1,200 (2017 -> 2018) / val 236 (the release's own validation split) / test 1,544 (2018 -> 2019).
+# The whole train split is the pool; unlabeled pixels (255) are ignored. Same setting as SECOND
+# (512 x 512, stride 32, random scaling).
+data:
+  dataset: hiucd_mini
+  root: data/HiUCD_mini_512     # or --data.root /path/to/HiUCD_mini_512 (scripts/prepare_hiucd_mini.py)
+  split_dir: splits
+  draw: 0
+  label_fraction: 0.0625
+  normalization: dataset         # per-date statistics of the training pool (scripts/dataset_stats.py)
+  labeled_batch_size: 8
+  unlabeled_batch_size: 8
+  eval_batch_size: 8
+  num_workers: 4                 # per loader; 4 loaders run at once in semi mode (WSL2 memory)
+  train_crop: null
+  scale_crop: true
+  monitor_size: 200
+trainer:
+  max_steps: 7500                # 50 epochs of the full pool (1,200 patches / batch 8 = 150 steps), every ratio
+  val_check_interval: 500

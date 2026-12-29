@@ -1,0 +1,8 @@
+# B2: B1 + a HARD consistency filter ("is a hand-made consistency rule enough?").
+# A pixel is dropped when its accepted change label and its class predictions that pass tau
+# are logically impossible in the transition frame (model.frame):
+#   general frame: "unchanged" while both heads confidently predict different classes
+#   strict frame : additionally "changed" with the same class at both dates
+# Overlay on main_configs/semi_softmax.yaml (add strict_frame.yaml for the strict variant).
+model:
+  rule: softmax_consistency

@@ -1,0 +1,6 @@
+# Ablation: the STRICT transition frame, i.e. the extra prior "changed => different class at the
+# two dates", used by the B2 consistency filter and the pseudo-label statistics. Valid only where the
+# training labels contain no same-class change (scripts/audit_labels.py). The audit found 4.2% of the
+# changed pixels of SECOND to be same-class changes (rebuilt buildings), so do NOT use it on SECOND.
+model:
+  frame: strict

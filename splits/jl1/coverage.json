@@ -1,0 +1,565 @@
+{
+  "pool_transitions_present": 8,
+  "splits": {
+    "draw0/1_16": {
+      "labeled_pairs": 228,
+      "changed_pixels": 4010871,
+      "transition_pixels": {
+        "cropland->road": 867315,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 135041,
+        "cropland->other": 1065476,
+        "road->cropland": 1081847,
+        "forest-grassland->cropland": 398237,
+        "building->cropland": 66276,
+        "other->cropland": 396679
+      },
+      "transition_images": {
+        "cropland->road": 58,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 16,
+        "cropland->other": 46,
+        "road->cropland": 66,
+        "forest-grassland->cropland": 28,
+        "building->cropland": 11,
+        "other->cropland": 21
+      },
+      "missing_transitions": [
+        "cropland->forest-grassland"
+      ],
+      "transitions_in_fewer_than_3_images": [],
+      "class_pixels_t1": {
+        "cropland": 2067832,
+        "road": 1081847,
+        "forest-grassland": 398237,
+        "building": 66276,
+        "other": 396679
+      },
+      "class_pixels_t2": {
+        "cropland": 1943039,
+        "road": 867315,
+        "forest-grassland": 0,
+        "building": 135041,
+        "other": 1065476
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [
+        "t2:forest-grassland"
+      ],
+      "cover_min_pairs": 20
+    },
+    "draw0/1_8": {
+      "labeled_pairs": 456,
+      "changed_pixels": 8019076,
+      "transition_pixels": {
+        "cropland->road": 1586723,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 468389,
+        "cropland->other": 1990190,
+        "road->cropland": 2163677,
+        "forest-grassland->cropland": 757812,
+        "building->cropland": 79101,
+        "other->cropland": 973184
+      },
+      "transition_images": {
+        "cropland->road": 119,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 37,
+        "cropland->other": 89,
+        "road->cropland": 132,
+        "forest-grassland->cropland": 57,
+        "building->cropland": 14,
+        "other->cropland": 45
+      },
+      "missing_transitions": [
+        "cropland->forest-grassland"
+      ],
+      "transitions_in_fewer_than_3_images": [],
+      "class_pixels_t1": {
+        "cropland": 4045302,
+        "road": 2163677,
+        "forest-grassland": 757812,
+        "building": 79101,
+        "other": 973184
+      },
+      "class_pixels_t2": {
+        "cropland": 3973774,
+        "road": 1586723,
+        "forest-grassland": 0,
+        "building": 468389,
+        "other": 1990190
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [
+        "t2:forest-grassland"
+      ],
+      "cover_min_pairs": 20
+    },
+    "draw0/1_4": {
+      "labeled_pairs": 911,
+      "changed_pixels": 16288537,
+      "transition_pixels": {
+        "cropland->road": 2660255,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 777615,
+        "cropland->other": 4575740,
+        "road->cropland": 4296309,
+        "forest-grassland->cropland": 1289984,
+        "building->cropland": 166494,
+        "other->cropland": 2522140
+      },
+      "transition_images": {
+        "cropland->road": 201,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 71,
+        "cropland->other": 191,
+        "road->cropland": 275,
+        "forest-grassland->cropland": 110,
+        "building->cropland": 31,
+        "other->cropland": 100
+      },
+      "missing_transitions": [
+        "cropland->forest-grassland"
+      ],
+      "transitions_in_fewer_than_3_images": [],
+      "class_pixels_t1": {
+        "cropland": 8013610,
+        "road": 4296309,
+        "forest-grassland": 1289984,
+        "building": 166494,
+        "other": 2522140
+      },
+      "class_pixels_t2": {
+        "cropland": 8274927,
+        "road": 2660255,
+        "forest-grassland": 0,
+        "building": 777615,
+        "other": 4575740
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [
+        "t2:forest-grassland"
+      ],
+      "cover_min_pairs": 20
+    },
+    "draw0/1_2": {
+      "labeled_pairs": 1822,
+      "changed_pixels": 32355340,
+      "transition_pixels": {
+        "cropland->road": 5249332,
+        "cropland->forest-grassland": 21060,
+        "cropland->building": 1466806,
+        "cropland->other": 8082839,
+        "road->cropland": 9079081,
+        "forest-grassland->cropland": 2867133,
+        "building->cropland": 397075,
+        "other->cropland": 5192014
+      },
+      "transition_images": {
+        "cropland->road": 399,
+        "cropland->forest-grassland": 1,
+        "cropland->building": 144,
+        "cropland->other": 356,
+        "road->cropland": 571,
+        "forest-grassland->cropland": 217,
+        "building->cropland": 64,
+        "other->cropland": 210
+      },
+      "missing_transitions": [],
+      "transitions_in_fewer_than_3_images": [
+        "cropland->forest-grassland"
+      ],
+      "class_pixels_t1": {
+        "cropland": 14820037,
+        "road": 9079081,
+        "forest-grassland": 2867133,
+        "building": 397075,
+        "other": 5192014
+      },
+      "class_pixels_t2": {
+        "cropland": 17535303,
+        "road": 5249332,
+        "forest-grassland": 21060,
+        "building": 1466806,
+        "other": 8082839
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [],
+      "cover_min_pairs": 20
+    },
+    "draw1/1_16": {
+      "labeled_pairs": 228,
+      "changed_pixels": 3900447,
+      "transition_pixels": {
+        "cropland->road": 674209,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 333774,
+        "cropland->other": 997721,
+        "road->cropland": 1049742,
+        "forest-grassland->cropland": 272350,
+        "building->cropland": 62544,
+        "other->cropland": 510107
+      },
+      "transition_images": {
+        "cropland->road": 46,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 23,
+        "cropland->other": 40,
+        "road->cropland": 73,
+        "forest-grassland->cropland": 27,
+        "building->cropland": 11,
+        "other->cropland": 22
+      },
+      "missing_transitions": [
+        "cropland->forest-grassland"
+      ],
+      "transitions_in_fewer_than_3_images": [],
+      "class_pixels_t1": {
+        "cropland": 2005704,
+        "road": 1049742,
+        "forest-grassland": 272350,
+        "building": 62544,
+        "other": 510107
+      },
+      "class_pixels_t2": {
+        "cropland": 1894743,
+        "road": 674209,
+        "forest-grassland": 0,
+        "building": 333774,
+        "other": 997721
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [
+        "t2:forest-grassland"
+      ],
+      "cover_min_pairs": 20
+    },
+    "draw1/1_8": {
+      "labeled_pairs": 456,
+      "changed_pixels": 7499527,
+      "transition_pixels": {
+        "cropland->road": 1359955,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 424894,
+        "cropland->other": 1610017,
+        "road->cropland": 2166626,
+        "forest-grassland->cropland": 684800,
+        "building->cropland": 162024,
+        "other->cropland": 1091211
+      },
+      "transition_images": {
+        "cropland->road": 92,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 37,
+        "cropland->other": 78,
+        "road->cropland": 147,
+        "forest-grassland->cropland": 54,
+        "building->cropland": 26,
+        "other->cropland": 50
+      },
+      "missing_transitions": [
+        "cropland->forest-grassland"
+      ],
+      "transitions_in_fewer_than_3_images": [],
+      "class_pixels_t1": {
+        "cropland": 3394866,
+        "road": 2166626,
+        "forest-grassland": 684800,
+        "building": 162024,
+        "other": 1091211
+      },
+      "class_pixels_t2": {
+        "cropland": 4104661,
+        "road": 1359955,
+        "forest-grassland": 0,
+        "building": 424894,
+        "other": 1610017
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [
+        "t2:forest-grassland"
+      ],
+      "cover_min_pairs": 20
+    },
+    "draw1/1_4": {
+      "labeled_pairs": 911,
+      "changed_pixels": 15634905,
+      "transition_pixels": {
+        "cropland->road": 2601941,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 763292,
+        "cropland->other": 3545824,
+        "road->cropland": 4633860,
+        "forest-grassland->cropland": 1503194,
+        "building->cropland": 210099,
+        "other->cropland": 2376695
+      },
+      "transition_images": {
+        "cropland->road": 184,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 68,
+        "cropland->other": 159,
+        "road->cropland": 304,
+        "forest-grassland->cropland": 110,
+        "building->cropland": 36,
+        "other->cropland": 108
+      },
+      "missing_transitions": [
+        "cropland->forest-grassland"
+      ],
+      "transitions_in_fewer_than_3_images": [],
+      "class_pixels_t1": {
+        "cropland": 6911057,
+        "road": 4633860,
+        "forest-grassland": 1503194,
+        "building": 210099,
+        "other": 2376695
+      },
+      "class_pixels_t2": {
+        "cropland": 8723848,
+        "road": 2601941,
+        "forest-grassland": 0,
+        "building": 763292,
+        "other": 3545824
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [
+        "t2:forest-grassland"
+      ],
+      "cover_min_pairs": 20
+    },
+    "draw1/1_2": {
+      "labeled_pairs": 1822,
+      "changed_pixels": 32089002,
+      "transition_pixels": {
+        "cropland->road": 4928207,
+        "cropland->forest-grassland": 7607,
+        "cropland->building": 1525527,
+        "cropland->other": 8525338,
+        "road->cropland": 8958263,
+        "forest-grassland->cropland": 2961816,
+        "building->cropland": 520790,
+        "other->cropland": 4661454
+      },
+      "transition_images": {
+        "cropland->road": 378,
+        "cropland->forest-grassland": 1,
+        "cropland->building": 139,
+        "cropland->other": 367,
+        "road->cropland": 586,
+        "forest-grassland->cropland": 207,
+        "building->cropland": 68,
+        "other->cropland": 210
+      },
+      "missing_transitions": [],
+      "transitions_in_fewer_than_3_images": [
+        "cropland->forest-grassland"
+      ],
+      "class_pixels_t1": {
+        "cropland": 14986679,
+        "road": 8958263,
+        "forest-grassland": 2961816,
+        "building": 520790,
+        "other": 4661454
+      },
+      "class_pixels_t2": {
+        "cropland": 17102323,
+        "road": 4928207,
+        "forest-grassland": 7607,
+        "building": 1525527,
+        "other": 8525338
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [],
+      "cover_min_pairs": 20
+    },
+    "draw2/1_16": {
+      "labeled_pairs": 228,
+      "changed_pixels": 4372186,
+      "transition_pixels": {
+        "cropland->road": 746639,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 182109,
+        "cropland->other": 1190164,
+        "road->cropland": 1092087,
+        "forest-grassland->cropland": 355625,
+        "building->cropland": 134366,
+        "other->cropland": 671196
+      },
+      "transition_images": {
+        "cropland->road": 53,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 14,
+        "cropland->other": 44,
+        "road->cropland": 71,
+        "forest-grassland->cropland": 25,
+        "building->cropland": 10,
+        "other->cropland": 27
+      },
+      "missing_transitions": [
+        "cropland->forest-grassland"
+      ],
+      "transitions_in_fewer_than_3_images": [],
+      "class_pixels_t1": {
+        "cropland": 2118912,
+        "road": 1092087,
+        "forest-grassland": 355625,
+        "building": 134366,
+        "other": 671196
+      },
+      "class_pixels_t2": {
+        "cropland": 2253274,
+        "road": 746639,
+        "forest-grassland": 0,
+        "building": 182109,
+        "other": 1190164
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [
+        "t2:forest-grassland"
+      ],
+      "cover_min_pairs": 20
+    },
+    "draw2/1_8": {
+      "labeled_pairs": 456,
+      "changed_pixels": 8569907,
+      "transition_pixels": {
+        "cropland->road": 1375035,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 398547,
+        "cropland->other": 2377468,
+        "road->cropland": 2125043,
+        "forest-grassland->cropland": 652215,
+        "building->cropland": 230033,
+        "other->cropland": 1411566
+      },
+      "transition_images": {
+        "cropland->road": 103,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 34,
+        "cropland->other": 102,
+        "road->cropland": 141,
+        "forest-grassland->cropland": 48,
+        "building->cropland": 20,
+        "other->cropland": 50
+      },
+      "missing_transitions": [
+        "cropland->forest-grassland"
+      ],
+      "transitions_in_fewer_than_3_images": [],
+      "class_pixels_t1": {
+        "cropland": 4151050,
+        "road": 2125043,
+        "forest-grassland": 652215,
+        "building": 230033,
+        "other": 1411566
+      },
+      "class_pixels_t2": {
+        "cropland": 4418857,
+        "road": 1375035,
+        "forest-grassland": 0,
+        "building": 398547,
+        "other": 2377468
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [
+        "t2:forest-grassland"
+      ],
+      "cover_min_pairs": 20
+    },
+    "draw2/1_4": {
+      "labeled_pairs": 911,
+      "changed_pixels": 17184445,
+      "transition_pixels": {
+        "cropland->road": 2579181,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 921125,
+        "cropland->other": 4907397,
+        "road->cropland": 4139871,
+        "forest-grassland->cropland": 1374805,
+        "building->cropland": 358778,
+        "other->cropland": 2903288
+      },
+      "transition_images": {
+        "cropland->road": 202,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 76,
+        "cropland->other": 200,
+        "road->cropland": 263,
+        "forest-grassland->cropland": 104,
+        "building->cropland": 34,
+        "other->cropland": 108
+      },
+      "missing_transitions": [
+        "cropland->forest-grassland"
+      ],
+      "transitions_in_fewer_than_3_images": [],
+      "class_pixels_t1": {
+        "cropland": 8407703,
+        "road": 4139871,
+        "forest-grassland": 1374805,
+        "building": 358778,
+        "other": 2903288
+      },
+      "class_pixels_t2": {
+        "cropland": 8776742,
+        "road": 2579181,
+        "forest-grassland": 0,
+        "building": 921125,
+        "other": 4907397
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [
+        "t2:forest-grassland"
+      ],
+      "cover_min_pairs": 20
+    },
+    "draw2/1_2": {
+      "labeled_pairs": 1822,
+      "changed_pixels": 33398953,
+      "transition_pixels": {
+        "cropland->road": 5409275,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 1768260,
+        "cropland->other": 8676035,
+        "road->cropland": 8904865,
+        "forest-grassland->cropland": 2558047,
+        "building->cropland": 562243,
+        "other->cropland": 5520228
+      },
+      "transition_images": {
+        "cropland->road": 415,
+        "cropland->forest-grassland": 0,
+        "cropland->building": 145,
+        "cropland->other": 370,
+        "road->cropland": 547,
+        "forest-grassland->cropland": 207,
+        "building->cropland": 60,
+        "other->cropland": 220
+      },
+      "missing_transitions": [
+        "cropland->forest-grassland"
+      ],
+      "transitions_in_fewer_than_3_images": [],
+      "class_pixels_t1": {
+        "cropland": 15853570,
+        "road": 8904865,
+        "forest-grassland": 2558047,
+        "building": 562243,
+        "other": 5520228
+      },
+      "class_pixels_t2": {
+        "cropland": 17545383,
+        "road": 5409275,
+        "forest-grassland": 0,
+        "building": 1768260,
+        "other": 8676035
+      },
+      "missing_classes": [],
+      "missing_rare_classes": [
+        "t2:forest-grassland"
+      ],
+      "cover_min_pairs": 20
+    }
+  }
+}

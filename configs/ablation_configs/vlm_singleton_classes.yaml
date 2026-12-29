@@ -1,0 +1,5 @@
+# Ablation of the method: no set-valued targets. Only one-class VLM sets become class labels; sets of
+# several classes are not used (isolates the set loss -log sum_{c in S} p_c).
+# Stack after main_configs/semi_vlm.yaml.
+model:
+  vlm_class_targets: singletons

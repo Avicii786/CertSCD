@@ -1,0 +1,51 @@
+# Shared trainer settings for one GPU (RTX 5060 Ti 16 GB).
+# Stack order: base/trainer.yaml -> base/<dataset>.yaml -> main_configs/<method>.yaml
+#              [-> framework_configs/unimatch.yaml] [-> ablation_configs/*.yaml]
+seed_everything: 0
+# Training recipe shared by EVERY method: the Bi-SRNet / SCanNet recipe (official
+# train_SCD.py) + their semantic consistency loss.
+model:
+  optimizer: sgd
+  lr: 0.1
+  momentum: 0.9
+  nesterov: true
+  weight_decay: 5.0e-4
+  poly_power: 1.5
+  encoder_lr_mult: 1.0
+  warmup_steps: 500
+  sem_weight: 0.5                # 0.5 * (L_t1 + L_t2)
+  change_balance: [0.75, 0.25]   # per-class means of the change loss (unchanged, changed)
+  lambda_sc: 1.0                 # SC loss; ablation_configs/no_sc.yaml turns it off
+trainer:
+  accelerator: gpu
+  devices: 1
+  precision: bf16-mixed          # halves memory and time on Blackwell GPUs
+  max_epochs: -1                 # training length is set in iterations (max_steps, per dataset)
+  check_val_every_n_epoch: null  # validate every val_check_interval steps, across epochs
+  log_every_n_steps: 50
+  num_sanity_val_steps: 0
+  benchmark: true
+  callbacks:
+    - class_path: certscd.engine.progress.UpdateBlockProgressBar   # one bar per table "Epoch"
+      init_args:
+        refresh_rate: 10
+    - class_path: pytorch_lightning.callbacks.ModelCheckpoint
+      init_args:
+        monitor: val_select_sek        # EMA teacher in semi runs (model.select_model), else the network
+        mode: max
+        save_top_k: 1
+        save_last: true
+        filename: best-step{step:06d}-sek{val_select_sek:.4f}
+        auto_insert_metric_name: false
+    # the final step's weights. save_last above only copies the best checkpoint whenever a new best is
+    # saved (pytorch_lightning 2.6), so it is not the final step. This keeps only the latest validation's
+    # weights (monitor null, top-1); used only by the declared last-checkpoint check, never for results.
+    - class_path: pytorch_lightning.callbacks.ModelCheckpoint
+      init_args:
+        monitor: null
+        save_top_k: 1
+        filename: final-step{step:06d}
+        auto_insert_metric_name: false
+    - class_path: pytorch_lightning.callbacks.LearningRateMonitor
+      init_args:
+        logging_interval: step

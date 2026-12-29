@@ -1,0 +1,14 @@
+# Install PyTorch (2.7 or newer) for your CUDA version from https://pytorch.org first.
+# Tested with Python 3.10 and pytorch_lightning 2.6.
+torch>=2.7
+pytorch-lightning>=2.6,<3
+jsonargparse[signatures]
+numpy
+pillow
+safetensors
+pyyaml
+tensorboard
+tqdm
+# optional
+matplotlib   # plots of the offline analysis scripts
+pytest       # tests

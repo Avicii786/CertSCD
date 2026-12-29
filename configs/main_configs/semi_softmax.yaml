@@ -1,0 +1,17 @@
+# B1: standard SSL baseline. Softmax heads, per-head confidence >= 0.95 (FixMatch style).
+# With framework_configs/unimatch.yaml stacked after it, this is "UniMatch-SCD", the baseline
+# every new method is built on and compared with.
+model:
+  semi: true
+  rule: softmax_perhead
+  tau: 0.95
+  lambda_u: 1.0
+  ema_decay: 0.99
+  ssl_warmup_steps: 2000
+  backbone_weights: pretrained/resnet34.safetensors
+trainer:
+  logger:
+    class_path: pytorch_lightning.loggers.TensorBoardLogger
+    init_args:
+      save_dir: experiments/semi_sup_experiments
+      name: auto

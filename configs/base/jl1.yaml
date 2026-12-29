@@ -1,0 +1,21 @@
+# JL1 (FoBa release, Jilin-1, 0.75 m, 256x256, 5 classes): official train (4,050) / test (1,950). The
+# release's val/ folder is test/ again (.tif images, *_gray labels) and is never read; validation is
+# carved once from train (splits/jl1/val.txt, 405 pairs, written by scripts/make_splits.py), as for SECOND.
+# Setting: native 256 x 256, encoder stride 32, random scaling.
+data:
+  dataset: jl1
+  root: data/JL1                # or --data.root /path/to/JL1
+  split_dir: splits
+  draw: 0
+  label_fraction: 0.0625
+  normalization: dataset         # per-date statistics of the training pool (scripts/dataset_stats.py)
+  labeled_batch_size: 8
+  unlabeled_batch_size: 8
+  eval_batch_size: 8
+  num_workers: 4                 # per loader; 4 loaders run at once in semi mode (WSL2 memory)
+  train_crop: null
+  scale_crop: true
+  monitor_size: 200
+trainer:
+  max_steps: 22750               # 50 epochs of the full pool (3,645 pairs / batch 8 = 455 steps), every ratio
+  val_check_interval: 1000

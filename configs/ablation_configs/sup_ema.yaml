@@ -1,0 +1,7 @@
+# Labeled-only control scored like the semi runs: keep an EMA copy of the network
+# (initialised at model.ssl_warmup_steps = 2000, decay model.ema_decay = 0.99, exactly as the
+# semi teacher) and select / report it (val_select_sek). This separates the gain of EMA
+# weight averaging from the gain of the unlabeled data.
+# Overlay on main_configs/supervised_softmax.yaml.
+model:
+  ema_teacher: true

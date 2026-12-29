@@ -1,0 +1,5 @@
+# Ablation of the method: the VLM does NOT add certified changes where the teacher is silent
+# (it still vetoes the teacher's conflicting "unchanged" and gives class targets).
+# Stack after main_configs/semi_vlm.yaml.
+model:
+  vlm_add: false

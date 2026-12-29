@@ -1,0 +1,19 @@
+# SECOND: official train (2,968) / test (1,694); validation carved once from train
+# (splits/second/val.txt, written by scripts/make_splits.py).
+data:
+  dataset: second
+  root: data/SECOND             # or --data.root /path/to/SECOND
+  split_dir: splits
+  draw: 0                        # nested split draw: 0, 1, 2
+  label_fraction: 0.125          # 0.0625, 0.125, 0.25, 0.5, or 1.0 (supervised only)
+  normalization: dataset         # per-date statistics (Bi-SRNet / SCanNet convention)
+  labeled_batch_size: 8
+  unlabeled_batch_size: 8
+  eval_batch_size: 8
+  num_workers: 4                 # per loader; 4 loaders run at once in semi mode (WSL2 memory)
+  train_crop: null               # e.g. 384 or 256 to cut compute; evaluation always uses full 512x512
+  scale_crop: true
+  monitor_size: 200              # analysis-only pseudo-label precision set (semi runs)
+trainer:
+  max_steps: 16650               # 50 epochs of the full pool (2,671 pairs / batch 8 = 333 steps), every ratio
+  val_check_interval: 1000

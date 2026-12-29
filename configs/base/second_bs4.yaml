@@ -1,0 +1,14 @@
+# Batch 4 + 4 (instead of 8 + 8). Per-step settings are rescaled so the schedule is the same per
+# training sample: twice the steps, half the learning rate (linear scaling), warm-ups and the
+# validation interval doubled, EMA decay sqrt(0.99) per step. Stack it LAST so its values win.
+data:
+  labeled_batch_size: 4
+  unlabeled_batch_size: 4
+model:
+  lr: 0.05
+  warmup_steps: 1000
+  ssl_warmup_steps: 4000
+  ema_decay: 0.995
+trainer:
+  max_steps: 33300
+  val_check_interval: 2000

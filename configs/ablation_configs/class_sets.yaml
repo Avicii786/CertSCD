@@ -1,0 +1,5 @@
+# Two-class set labels on B1 ("B1 + sets"): on an accepted-changed pixel, a date whose top-1
+# probability misses tau gets the set {top-1, top-2} when the pair reaches tau; the loss is
+# -log(p_a + p_b). Ablation / reference for set-valued supervision.
+model:
+  class_sets: true

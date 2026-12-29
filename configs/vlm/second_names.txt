@@ -1,0 +1,6 @@
+water,river,lake,pond
+bare ground,bareland,barren land,soil,road,pavement,parking lot
+low vegetation,grass,grassland,farmland,cropland,shrub
+tree,forest,woodland
+building,roof,house
+playground,sports field,running track,stadium,tennis court,basketball court

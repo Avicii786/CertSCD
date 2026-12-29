@@ -1,0 +1,5 @@
+# Ablation of the method: no veto. Where a certified change contradicts the teacher's "unchanged",
+# the teacher's label is kept (the VLM still adds changes and gives class targets).
+# Stack after main_configs/semi_vlm.yaml.
+model:
+  vlm_veto: false

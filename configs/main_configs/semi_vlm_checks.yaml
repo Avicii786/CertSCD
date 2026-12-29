@@ -1,0 +1,10 @@
+# THE METHOD with checks: semi_vlm.yaml + the calibrated VLM also checks the teacher's OWN claims
+# (certscd/pseudo/merge.py):
+#   vlm_class_check:   a teacher class label outside the VLM's calibrated class set is replaced by that set
+#   vlm_nochange_veto: a teacher "changed" where the VLM certifies no change is ignored
+# Stack after semi_softmax.yaml and framework_configs/unimatch.yaml, and pass --data.vlm_maps <maps made by
+# scripts/certify_pairs.py with --alpha-nc, for the same fraction and draw>.
+model:
+  vlm_merge: true
+  vlm_class_check: true
+  vlm_nochange_veto: true
