@@ -1,15 +1,43 @@
-# CertSCD
+<div align="center">
+
+  <h1>Cert SCD</h1>
+  
+
+</div>
+
 ## Semi-Supervised Semantic Change Detection via Error-Bounded Pseudo-Labeling
 
 Official PyTorch implementation of **certified semi-supervised SCD (CertSCD)**.
 
-CertSCD trains a semantic change detection (SCD) network from a few labeled and many unlabeled image
-pairs. A frozen vision–language model (SegEarth-OV) gives class probabilities for both dates of every
-unlabeled pair. **Set-based change certification**, calibrated on the labeled pairs, turns them into
-change pseudo-labels whose expected rate of false changes does not exceed a level α chosen in advance.
-**Certified correction** merges these certified changes into the pseudo-labels of a teacher–student
-network. At test time only the SCD network runs: the VLM, the calibration and the correction are used
-during training only.
+Abstract:
+
+`Semantic change detection (SCD) identifies the
+changed regions in bitemporal remote sensing images and their
+land-cover categories at both dates, but its pixel-level labels are
+expensive to produce. Semi-supervised SCD, which also learns
+from unlabeled image pairs through pseudo-labels, has therefore
+attracted increasing attention. However, existing methods select
+these pseudo-labels by the network’s own confidence, so how
+many of them are wrong is unknown, and changes on which the
+network is not confident receive none. To address these issues,
+this article proposes certified semi-supervised SCD (CertSCD),
+an error-bounded pseudo-labeling framework. First, set-based
+change certification obtains change pseudo-labels from a frozen
+vision–language model (VLM). It calibrates, on the labeled pairs,
+the sets of land-cover classes that the VLM cannot rule out
+and certifies a pixel as changed only when the sets of the
+two dates share no class, so that the expected rate of false
+changes is guaranteed not to exceed a level chosen in advance,
+without retraining the VLM. Then, certified correction merges
+the certified changes into the teacher’s pseudo-labels: it adds
+them where the teacher has none, ignores the teacher’s pseudo-
+labels that contradict them, and uses the calibrated class sets
+as class targets, while the SCD network and its inference cost
+remain unchanged. Experiments on SECOND, JL1, and Hi-UCD
+mini show that CertSCD achieves the highest separated kappa
+(SeK) at every label ratio from 1/16 to 1/2 compared with other
+representative SCD networks, with gains of up to 5.60, 8.58,
+and 6.02 points, respectively`
 
 ![CertSCD framework](assets/framework.png)
 
